@@ -1,9 +1,19 @@
-Store Management System (Node.js & MongoDB)
+# Gestion de stock et de clientèle
 
- Liens et Ressources
- 
- Le rapport technique détaillé est disponible dans ce dépôt sous le nom de "Web Project Report.pdf"
+Application web réalisée à l’INPT pour gérer les clients et l’inventaire d’un commerce. Express traite les requêtes, MongoDB conserve les données et EJS affiche les pages.
 
- 
+## Getting started
 
-Ce projet réalisé à l'INPT, est une plateforme de gestion complète conçue pour aider les petites et moyennes entreprises à organiser leurs données clients et leur inventaire de produits. L'objectif est de remplacer les méthodes manuelles par une solution web centralisée, précise et accessible en temps réel.Le projet implémente une architecture RESTful robuste permettant une manipulation fluide des données via une interface moderne et responsive.
+Installer Node.js, npm et MongoDB, puis démarrer MongoDB en local sur le port 27017. Le dépôt fournit le fichier de verrouillage npm. La première commande Node ci-dessous en extrait le manifeste pour cette copie locale.
+
+```sh
+git clone https://github.com/Mount1ssir/Project-weeb.git
+cd Project-weeb
+node -e "const fs=require('node:fs');const p=require('./package-lock.json').packages[''];fs.writeFileSync('package.json',JSON.stringify(p,null,2),{flag:'wx'})"
+npm ci
+node app.js
+```
+
+Ouvrir http://localhost:3001/. L’application utilise la base `MydataBase`.
+
+[Consulter le rapport technique](Web%20Project%20Report.pdf.pdf)
